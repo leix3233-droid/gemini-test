@@ -1,0 +1,29 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/index/index",
+    "pages/logs/logs",
+    "pages/demo/demo",
+    "pages/play/play"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "乐听音乐",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "list": [{
+      "pagePath": "pages/home/home",
+      "text": "首页",
+      "iconPath": "images/tab_icon_home.png",
+      "selectedIconPath": "images/tab_icon_home.png"
+    },{
+      "pagePath": "pages/demo/demo",
+      "text": "DEMO",
+      "iconPath": "images/tab_icon_new.png",
+      "selectedIconPath": "images/tab_icon_new.png"
+    }]
+  }
+}
+

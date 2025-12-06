@@ -1,0 +1,33 @@
+<!--pages/play/play.wxml-->
+<view class='word'>
+  <text>{{mname}}</text>
+  <text>{{mauthor}}</text>
+  <view class='img'>
+    <image src='{{mposter}}'></image>
+  </view>
+
+
+</view>
+<audio id='musicplayer' src='{{murl}}' name='{{mname}}' author='{{mauthor}}' poster='{{mposter}}'></audio>
+
+<!--滑动条-->
+<view class='audio_progress'>
+      <slider block-size='14' bindchange='audioChange' bindchanging='audioChanging' value='{{sliderValue}}'></slider>
+      <view>{{musicTime}}</view>
+    </view>
+
+<!--button-->
+<view class='butt'>
+  <image src='../../images/random.png'></image>
+  <image src='../../images/left.png'></image>
+  <image src='../../images/play.png' bindtap='audioPause'></image>
+  <image src='../../images/right.png'></image>
+  <image src='../../images/menu.png'></image>
+</view>
+
+<view class='button'>
+  <image src='../../images/heart.png'></image>
+  <image src='../../images/Arrow Left.png'></image>
+  <image src='../../images/share1.png'></image>
+  <image src='../../images/delete.png'></image>
+</view>

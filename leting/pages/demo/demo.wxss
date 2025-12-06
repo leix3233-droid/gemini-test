@@ -1,0 +1,6 @@
+/* pages/demo/demo.wxss */
+.b{
+  background-image: url(../../images/like.png);
+  width:100rpx;
+  height: 30rpx;
+}

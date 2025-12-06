@@ -1,0 +1,90 @@
+/* pages/home/home.wxss */
+page{
+  background-color: #f2f2f2;
+}
+/*标签类型选择器*/
+swiper{
+  height: 400rpx;
+}
+
+swiper image{
+  height: 100%;
+  width: 100%;
+}
+
+/*样式类型选择器*/
+.topTab{
+  height: 200rpx;
+  background-color: white;
+  /*横向等比排放*/
+  display: flex;
+  justify-content: space-around;
+  align-items: center;/*垂直居中*/
+}
+
+.topTab view{
+  width:22%;
+  height:90%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+/* .topTab_blue{
+  background-color: blue;
+} */
+
+.topTab view image{
+  width: 100rpx;
+  height: 100rpx;
+}
+
+.topTab view text{
+  font-size: 28rpx;
+}
+
+/* 热门原创 */
+.hotSelf{
+  height: 550rpx;
+  background-color:white;
+  margin-top: 40rpx;
+}
+
+.titleWarp{
+  height: 44rpx;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 20rpx 40rpx;
+  align-items: center;
+}
+
+.titleWarp > text:first-child{
+  border-left: 8rpx #1392db solid;
+}
+
+.titleWarp > text:last-child{
+  font-size: 28rpx;
+}
+
+movable-area{
+  width: 100%;
+  height: 550rpx;
+}
+
+movable-view{
+  height: 500rpx;
+  width: 282%;
+  display: flex;
+  padding: 0 40rpx;
+}
+
+movable-view view image{
+  width: 500rpx;
+  height: 70%;
+  margin-right: 40rpx;
+  border-radius: 20rpx;
+}
+

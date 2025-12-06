@@ -1,0 +1,68 @@
+/* pages/play/play.wxss */
+page{
+  background-color: rgb(187, 184, 184);
+}
+.word{
+  color: white;
+  height: 800rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.word > text:nth-child(2){
+  font-size: 24rpx;
+}
+.word image{
+  animation: audio-rotate 8s linear infinite;
+}
+@keyframes audio-rotate {
+  0% {
+    transform: rotateZ(0deg);
+  }
+  
+  100% {
+    transform: rotateZ(360deg);
+  }
+}
+
+
+.img image{
+  height: 400rpx;
+  width: 400rpx;
+  border-radius: 200rpx;
+ // margin-top: 100rpx;
+}
+
+
+.butt image{
+  height: 75rpx;
+  width: 75rpx;
+  justify-content: center;
+  align-items: center; 
+  margin-left: 70rpx;
+}
+.butt > image:first-child{
+  height: 50rpx;
+  width: 50rpx;
+}
+.butt > image:nth-child(3){
+  height: 100rpx;
+  width: 100rpx;
+}
+.butt >image:last-child{
+  height: 50rpx;
+  width: 50rpx;
+}
+
+.button{
+  margin-top: 50rpx;
+}
+.button image{
+  height: 30rpx;
+  width: 30rpx;
+  margin-left: 125rpx;
+  
+}
+

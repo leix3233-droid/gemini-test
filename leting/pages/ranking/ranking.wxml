@@ -1,0 +1,99 @@
+<!--pages/ranking/ranking.wxml-->
+<!--榜单-->
+<view class='search'>
+  <view style='background:white;'>
+    <text>搜索</text>
+  </view>
+</view>
+
+<view class='play'>
+  <view class='one'>
+    <image src='../../images/play2.png'></image>
+  </view>
+  <text>全部播放</text>
+  
+  <view class='two'>
+    <image src='../../images/down.png'></image>
+    <image src='../../images/select.png'></image>
+  </view>
+</view>
+
+
+<view class='song'>
+  <view>
+    <image src='../../images/play1.png'></image>
+  </view>
+  <view class='text'>
+    <text>Rolling in the Deeps</text>
+    <text>Adele</text>
+  </view>
+  <text>03:50</text>
+
+</view>
+<view class='song'>
+  <view>
+    <image src='../../images/play1.png'></image>
+  </view>
+  <view class='text'>
+    <text>Faded</text>
+    <text>Alan Walker</text>
+  </view>
+  <text>03:50</text>
+
+</view>
+<view class='song'>
+  <view>
+    <image src='../../images/play1.png'></image>
+  </view>
+  <view class='text'>
+    <text>Let It Go</text>
+    <text>Demi Lovato</text>
+  </view>
+  <text>03:50</text>
+
+</view>
+<view class='song'>
+  <view>
+    <image src='../../images/play1.png'></image>
+  </view>
+  <view class='text'>
+    <text>Shape of You</text>
+    <text>Ed Sheeran</text>
+  </view>
+  <text>03:50</text>
+
+</view>
+
+<view class='song'>
+  <view>
+    <image src='../../images/play1.png'></image>
+  </view>
+  <view class='text'>
+    <text>Mean</text>
+    <text>Talor Swift</text>
+  </view>
+  <text>03:50</text>
+
+</view>
+<view class='song'>
+  <view>
+    <image src='../../images/play1.png'></image>
+  </view>
+  <view class='text'>
+    <text>光年之外</text>
+    <text>邓紫棋</text>
+  </view>
+  <text>03:50</text>
+
+</view>
+<view class='song'>
+  <view>
+    <image src='../../images/play1.png'></image>
+  </view>
+  <view class='text'>
+    <text>淘汰</text>
+    <text>陈奕迅</text>
+  </view>
+  <text>03:50</text>
+
+</view>

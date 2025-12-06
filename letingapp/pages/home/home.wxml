@@ -1,0 +1,111 @@
+<!--pages/home/home.wxml-->
+<!--首页头部滑动广告-->
+<swiper>
+  <swiper-item>
+    <image src='../../images/home/banner01.jpg'></image>
+  </swiper-item>
+  <swiper-item>
+    <image src='../../images/home/banner02.jpg'></image>
+  </swiper-item>
+</swiper>
+
+<!--导航-->
+<view class='topTab'>
+  <view>
+    <image src='../../images/topicon01.png'></image>
+    <text>榜单</text>
+  </view>
+  <view>
+    <image src='../../images/topicon02.png'></image>
+    <text>明星</text>
+  </view>
+  <view>
+    <image src='../../images/topicon03.png'></image>
+    <text>附近</text>
+  </view>
+  <view>
+    <image src='../../images/topicon04.png'></image>
+    <text>马克</text>
+  </view>
+</view>
+
+<!--热门原创-->
+<view class='hotSelf'>
+  <view class='titleWarp'>
+    <text>热门原创</text>
+    <text>更多</text>
+  </view>
+  <view class='hotSelf_cont'>
+    <movable-area>
+      <movable-view direction='horizontal' inertia='true'>
+        <navigator url='../play/play?mn=沙漠骆驼&ma=展展和罗罗&mu=http://www.ytmp3.cn/down/53809.mp3&mp=../../images/home/img01.jpg'>
+          <view>
+            <image mode='widthFix' src='../../images/home/img01.jpg'></image>
+            <view class='songTitle'>沙漠骆驼</view>
+            <view class='songSinger'>展展和罗罗</view>
+          </view>
+        </navigator>
+
+        <navigator url='../play/play?mn=可能否 (Cover 木小雅)&ma=孟大宝&mu=http://www.ytmp3.cn/down/55180.mp3&mp=../../images/home/img02.jpg'>
+          <view>
+            <image mode='widthFix' src='../../images/home/img02.jpg'></image>
+            <view class='songTitle'>可能否 (Cover 木小雅)</view>
+            <view class='songSinger'>孟大宝</view>
+          </view>
+        </navigator>
+
+        <navigator url='../play/play'>
+          <view>
+            <image mode='widthFix' src='../../images/home/img03.jpg'></image>
+            <view class='songTitle'>沙漠骆驼</view>
+            <view class='songSinger'>展展和罗罗</view>
+          </view>
+        </navigator>
+
+        <navigator url='../play/play'>
+          <view>
+            <image mode='widthFix' src='../../images/home/img04.jpg'></image>
+            <view class='songTitle'>沙漠骆驼</view>
+            <view class='songSinger'>展展和罗罗</view>
+          </view>
+        </navigator>
+      </movable-view>
+    </movable-area>
+
+  </view>
+</view>
+
+<!--热门原创-->
+<view class='hotSelf'>
+  <view class='titleWarp'>
+    <text>热门原创</text>
+    <text>更多</text>
+  </view>
+  <view class='hotSelf_cont'>
+    <movable-area>
+      <movable-view direction='horizontal' inertia='true'>
+        <view>
+          <image mode='widthFix' src='../../images/home/img01.jpg'></image>
+          <view class='songTitle'>沙漠骆驼</view>
+          <view class='songSinger'>展展和罗罗</view>
+        </view>
+        <view>
+          <image mode='widthFix' src='../../images/home/img02.jpg'></image>
+          <view class='songTitle'>沙漠骆驼</view>
+          <view class='songSinger'>展展和罗罗</view>
+        </view>
+        <view>
+          <image mode='widthFix' src='../../images/home/img03.jpg'></image>
+          <view class='songTitle'>沙漠骆驼</view>
+          <view class='songSinger'>展展和罗罗</view>
+        </view>
+        <view>
+          <image mode='widthFix' src='../../images/home/img04.jpg'></image>
+          <view class='songTitle'>沙漠骆驼</view>
+          <view class='songSinger'>展展和罗罗</view>
+        </view>
+      </movable-view>
+    </movable-area>
+
+  </view>
+</view>

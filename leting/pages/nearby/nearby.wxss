@@ -1,0 +1,171 @@
+/* pages/nearby/nearby.wxss */
+page{
+
+  background-color: #f2f2f2
+
+}
+
+.third{
+
+  height: 400rpx;
+}
+
+.third view image{
+
+  height: 400rpx;
+
+  width: 100%;
+
+}
+
+view{
+  height: 100rpx; 
+}
+
+
+
+view image{
+
+  height: 100%;
+
+  width: 100rpx;
+
+  border-radius: 50rpx;
+
+}
+
+.dongtai{
+
+  height: 500rpx;
+
+  background-color: white;
+
+}
+
+.ab{
+
+  background-color: pink;
+
+  color: white;
+
+}
+
+.ac{
+
+  color: rgb(192, 189, 189);
+
+}
+
+.ae{
+
+  height: 30rpx;
+
+}
+
+.ad{
+
+  height: 50rpx;
+
+  display: flex;
+
+  justify-content: space-around;
+
+  align-items: center;/*垂直居中,ad是文字惊鸿*/
+
+}
+
+.af{
+
+  height: 200rpx;
+
+  display: flex;/*横向等比*/
+
+  justify-content: space-around;
+
+  align-items:center;/*垂直居中*/
+
+  background-color:white;
+
+}
+
+.af view{
+
+  height:100%;
+
+  width: 80%;
+
+  background-color:rgb(203, 203, 204);
+
+  flex-direction: row;
+
+}
+
+.af view image{
+
+  height: 200rpx;
+
+  width: 200rpx;
+
+  justify-content: space-around;
+
+  align-items:center;/*垂直居中*/
+
+}
+
+.ag view text{
+
+   display: flex;
+
+  justify-content: space-around;
+
+  align-items: center;
+
+}
+
+.ah{
+
+  height: 200rpx;
+
+  background-color: #fff;
+
+  /*横向等比排放*/
+
+  display: flex;
+
+  justify-content: space-around;
+
+  align-items: center;/*垂直居中*/
+
+}
+
+.ah view{
+
+  width:22%;
+
+  height:90%;
+
+  display: flex;
+
+  align-items: center;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+}
+
+.ah view image{
+
+  height:50rpx;
+
+  width: 50rpx;
+
+}
+
+
+
+.ah view text{
+
+  font-size: 28rpx;
+
+}

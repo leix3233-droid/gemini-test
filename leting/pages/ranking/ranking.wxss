@@ -1,0 +1,66 @@
+/* pages/ranking/ranking.wxss */
+page{
+  background-color: #f2f2f2;
+}
+.search{
+  height: 66rpx;
+  background-color: rgb(7, 165, 228);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.search view{
+  width: 95%;
+  height: 74%;
+  border-radius: 30rpx;
+}
+.search view text{
+  display: flex;
+  font-size: 24rpx;
+  align-items: center;
+  justify-content: center;
+  margin-top: 8rpx;
+  color: gray;
+}
+
+.play {
+  height: 70rpx;
+  width: 100%;
+  background-color: white;
+  display: flex;
+  justify-content: space-around;
+}
+.play image{
+  width: 50rpx;
+  height: 50rpx;
+}
+
+.song{
+  margin-top: 5rpx;
+  height: 200rpx;
+  background-color: white;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.song view image{
+  height: 80rpx;
+  width: 80rpx;
+}
+.song view text{
+  color: black;
+  display: flex;
+  align-items: center;
+  
+} 
+.song text{
+  font-size: 28rpx;
+  color: gray;
+}
+.text > text:last-child{
+  color: gray;
+}
+
+
+
+

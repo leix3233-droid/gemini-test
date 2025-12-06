@@ -1,0 +1,86 @@
+<!--pages/nearby/nearby.wxml-->
+
+<view class='third'>
+
+  <view>
+
+    <image src='../../images/home/banner02.jpg'></image>
+
+  </view>
+
+</view>
+
+<text>你关注的他们 ></text>
+
+<view>
+
+  <view-item>
+
+    <image src='../../images/home/123.jpg'></image>
+
+  </view-item>
+
+</view>
+
+<view class='dongtai'>
+
+  <view class='titled'>
+
+    <image src='../../images/home/123.jpg'></image>
+
+    <text class='ab'>陌生人</text>
+
+    <text class='ac'>分享单曲:</text>
+
+  </view>
+
+  <view class='ae'></view>
+
+  <view class='ad'>
+
+    <text>惊鸿</text>
+
+  </view>
+
+  <view class='af'>
+
+    <view class='ag'>
+
+      <image src='../../images/play/Adele.png'></image>
+
+      <text>Rolling In The Deep</text>
+
+    </view>
+
+  </view>
+
+  <!--dianzan-->
+
+  <view class='ah'>
+    <view>
+
+      <image src='../../images/good.png'></image>
+
+      <text>点赞</text>
+
+    </view>
+
+    <view>
+
+      <image src='../../images/conment.png'></image>
+
+      <text>评论</text>
+
+    </view>
+
+    <view>
+
+      <image src='../../images/share.png'></image>
+
+      <text>转发</text>
+
+    </view>
+
+  </view>
+
+</view>

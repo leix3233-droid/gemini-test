@@ -1,0 +1,3 @@
+<!--pages/demo/demo.wxml-->
+<text>你已经来到了川农</text>
+<video src='http://live.hn0746.com/hnws/sd/live.m3u8'></video>
